@@ -1,0 +1,18 @@
+{ "doctors": [
+    {
+      "id": "1",
+      "name": "Dr. Smith",
+      "specialty": "Cardiology",
+      "phone_number": "123-456-7890",
+      "pwd": "123",
+      "email": "smith@gmail.com"
+    },
+    {
+      "id": "21c788cb-b77e-4e2b-9467-03933314cf01",
+      "name": "john",
+      "specialty": "Cardiologists",
+      "phone_number": "4567895252",
+      "pwd": "123",
+      "email": "john@gmail.com"
+    }
+  ]}
