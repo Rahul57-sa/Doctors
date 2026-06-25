@@ -15,4 +15,16 @@
       "pwd": "123",
       "email": "john@gmail.com"
     }
+  ],
+   "medicines" :[
+    {
+      "id" : 1 ,
+      "name" : "Parasitamol",
+      "price" : 12000
+    },
+    {
+      "id" : 2 ,
+      "name" : "aspirine",
+      "price" : 1200
+    }
   ]}
